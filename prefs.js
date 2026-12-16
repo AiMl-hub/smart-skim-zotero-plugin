@@ -1,0 +1,12 @@
+pref("extensions.smartskim.density", "medium");
+pref("extensions.smartskim.facet.goal", true);
+pref("extensions.smartskim.facet.novelty", true);
+pref("extensions.smartskim.facet.method", true);
+pref("extensions.smartskim.facet.result", true);
+pref("extensions.smartskim.facet.limitation", true);
+pref("extensions.smartskim.createNote", true);
+pref("extensions.smartskim.commentLabels", true);
+pref("extensions.smartskim.llm.provider", "none");
+pref("extensions.smartskim.llm.apiKey", "");
+pref("extensions.smartskim.llm.model", "");
+pref("extensions.smartskim.llm.endpoint", "");

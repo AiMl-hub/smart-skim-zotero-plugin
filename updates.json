@@ -1,0 +1,17 @@
+{
+  "addons": {
+    "smart-skim@local.plugin": {
+      "updates": [
+        {
+          "version": "0.2.0",
+          "update_link": "https://github.com/AiMl-hub/smart-skim-zotero-plugin/releases/download/v0.2.0/smart-skim.xpi",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "6.999"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+<vbox id="smartskim-prefs" xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul" xmlns:html="http://www.w3.org/1999/xhtml">
+  <groupbox>
+    <label><html:h2>Highlights</html:h2></label>
+    <hbox align="center">
+      <label value="How much to highlight:"/>
+      <menulist preference="extensions.smartskim.density">
+        <menupopup>
+          <menuitem label="Low (about 1 per page)" value="low"/>
+          <menuitem label="Medium (about 2 per page)" value="medium"/>
+          <menuitem label="High (about 3–4 per page)" value="high"/>
+        </menupopup>
+      </menulist>
+    </hbox>
+    <label value="Facets to highlight:"/>
+    <checkbox label="🎯 Goal (purple)" preference="extensions.smartskim.facet.goal"/>
+    <checkbox label="✨ Novelty (orange)" preference="extensions.smartskim.facet.novelty"/>
+    <checkbox label="🛠 Method (blue)" preference="extensions.smartskim.facet.method"/>
+    <checkbox label="📈 Result (green)" preference="extensions.smartskim.facet.result"/>
+    <checkbox label="⚠️ Limitation (red)" preference="extensions.smartskim.facet.limitation"/>
+    <checkbox label="Write the facet name in each highlight's comment" preference="extensions.smartskim.commentLabels"/>
+    <checkbox label="Also create a 'Smart Skim' summary note (easy to read on iPhone)" preference="extensions.smartskim.createNote"/>
+  </groupbox>
+  <groupbox>
+    <label><html:h2>AI classification (optional)</html:h2></label>
+    <description>Without AI, Smart Skim uses built-in rules and nothing leaves your Mac. With AI, the paper's sentences (text only) are sent to the provider you pick, which gives noticeably better highlights.</description>
+    <hbox align="center">
+      <label value="Provider:"/>
+      <menulist preference="extensions.smartskim.llm.provider">
+        <menupopup>
+          <menuitem label="None: built-in rules" value="none"/>
+          <menuitem label="Ollama: runs on this Mac, nothing leaves it (recommended)" value="ollama"/>
+          <menuitem label="Anthropic (Claude)" value="anthropic"/>
+          <menuitem label="OpenAI-compatible (OpenAI, OpenRouter, LM Studio…)" value="openai"/>
+        </menupopup>
+      </menulist>
+    </hbox>
+    <hbox align="center"><label value="API key:"/><html:input type="password" preference="extensions.smartskim.llm.apiKey" style="flex:1"/></hbox>
+    <hbox align="center"><label value="Model:"/><html:input type="text" preference="extensions.smartskim.llm.model" placeholder="Ollama: qwen3.5:4b (default) or qwen3.5:2b for more speed" style="flex:1"/></hbox>
+    <hbox align="center"><label value="Endpoint (optional):"/><html:input type="text" preference="extensions.smartskim.llm.endpoint" placeholder="Ollama: http://localhost:11434 (default)" style="flex:1"/></hbox>
+  </groupbox>
+</vbox>

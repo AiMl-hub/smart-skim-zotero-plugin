@@ -1,0 +1,151 @@
+id,venue,heldout,title,comment
+2511.14096v1,NeurIPS,True,NeuroPath: Neurobiology-Inspired Path Tracking and Reflection for Semantically Coherent Retrieval,Accepted by NeurIPS 2025
+2512.11087v1,NeurIPS,True,Clip-and-Verify: Linear Constraint-Driven Domain Clipping for Accelerating Neural Network Verification,Accepted to NeurIPS 2025
+2511.17225v1,NeurIPS,True,TP-MDDN: Task-Preferenced Multi-Demand-Driven Navigation with Autonomous Decision-Making,Accepted at NeurIPS 2025
+2512.06870v2,NeurIPS,True,Towards Robust Pseudo-Label Learning in Semantic Segmentation: An Encoding Perspective,Accepted by Conference on Neural Information Processing Systems (NeurIPS 2025)
+2609.07876v1,NeurIPS,True,LLM Layers Immediately Correct Each Other,Published at NeurIPS 2025
+2512.24695v1,NeurIPS,False,Nested Learning: The Illusion of Deep Learning Architectures,A version of this work is published at Neural Information Processing Systems (NeurIPS) 2025
+2512.01352v2,NeurIPS,False,OpenBox: Annotate Any Bounding Boxes in 3D,Accepted by NeurIPS 2025
+2512.02161v1,NeurIPS,False,FineGRAIN: Evaluating Failure Modes of Text-to-Image Models with Vision Language Model Judges,Accepted to NeurIPS 2025 Datasets and Benchmarks Track
+2512.10359v1,NeurIPS,False,Tool-Augmented Spatiotemporal Reasoning for Streamlining Video Question Answering Task,Accepted by NeurIPS 2025 main track
+2511.16666v1,NeurIPS,False,SceneDesigner: Controllable Multi-Object Image Generation with 9-DoF Pose Manipulation,"NeurIPS 2025 (Spotlight), Project Page: https://henghuiding.com/SceneDesigner/"
+2512.20107v1,NeurIPS,False,UMAMI: Unifying Masked Autoregressive Models and Deterministic Rendering for View Synthesis,Accepted to NeurIPS 2025. The first two authors contributed equally
+2512.02339v1,NeurIPS,False,Video Diffusion Models Excel at Tracking Similar-Looking Objects Without Supervision,Accepted at NeurIPS 2025
+2512.13534v1,NeurIPS,False,Pancakes: Consistent Multi-Protocol Image Segmentation Across Biomedical Domains,Accepted at NeurIPS 2025. Code available at: https://github.com/mariannerakic/Pancakes
+2511.22664v1,NeurIPS,False,VaMP: Variational Multi-Modal Prompt Learning for Vision-Language Models,Accepted to NeurIPS 2025
+2601.10058v1,NeurIPS,False,Unlabeled Data Can Provably Enhance In-Context Learning of Transformers,Published as a conference paper at NeurIPS 2025
+2512.01405v1,NeurIPS,False,Fantastic Features and Where to Find Them: A Probing Method to combine Features from Multiple Foundation Models,Published at NeurIPS 2025
+2602.11609v1,NeurIPS,False,scPilot: Large Language Model Reasoning Toward Automated Single-Cell Analysis and Discovery,Accepted at NeurIPS 2025 Main Conference
+2512.22629v1,NeurIPS,False,DICE: Discrete Interpretable Comparative Evaluation with Probabilistic Scoring for Retrieval-Augmented Generation,Accepted at ResponsibleFM @ NeurIPS 2025
+2511.18470v1,NeurIPS,False,Gaze Beyond the Frame: Forecasting Egocentric 3D Visual Span,NeurIPS 2025 Spotlight
+2603.28824v1,NeurIPS,False,SNEAKDOOR: Stealthy Backdoor Attacks against Distribution Matching-based Dataset Condensation,"29 pages, 5 figures, accepted to NeurIPS 2025"
+2511.21584v1,NeurIPS,False,Model-Based Policy Adaptation for Closed-Loop End-to-End Autonomous Driving,Published at NeurIPS 2025: https://openreview.net/forum?id=4OLbpaTKJe
+2601.06109v1,NeurIPS,False,CBMAS: Cognitive Behavioral Modeling via Activation Steering,Accepted to CogInterp @ NeurIPS 2025. Equal contribution by Ahmed H. Ismail and Anthony Kuang
+2512.00947v2,NeurIPS,False,Table as a Modality for Large Language Models,Accepted to NeurIPS 2025
+2511.21998v2,NeurIPS,False,Can Multi-Modal LLMs Provide Live Step-by-Step Task Guidance?,Accepted to NeurIPS 2025 (Project page: https://apratimbh.github.io/livecook)
+2602.05230v1,NeurIPS,False,ZeroS: Zero-Sum Linear Attention for Efficient Transformers,Camera-ready version. Accepted at NeurIPS 2025
+2506.18879v1,ICML,True,CommVQ: Commutative Vector Quantization for KV Cache Compression,ICML 2025 poster
+2508.17090v5,ICML,True,"Neural Stochastic Differential Equations on Compact State Spaces: Theory, Methods, and Application to Suicide Risk Modeling","Accepted at The 1st Symposium on Probabilistic Machine Learning (ProbML) 2026, and at the Methods and Opportunities at Small Scale (MOSS), ICML 2025, Vancouver, Canada"
+2512.06886v1,ICML,True,Balanced Learning for Domain Adaptive Semantic Segmentation,Accepted by International Conference on Machine Learning (ICML 2025)
+2506.17558v1,ICML,True,SynDaCaTE: A Synthetic Dataset For Evaluating Part-Whole Hierarchical Inference,"Accepted at Methods and Opportunities at Small Scale (MOSS), ICML 2025, Vancouver, Canada"
+2506.08954v1,ICML,True,Protriever: End-to-End Differentiable Protein Homology Search for Fitness Prediction,Accepted at ICML 2025
+2506.06873v1,ICML,False,Log-Sum-Exponential Estimator for Off-Policy Evaluation and Learning,Accepted as spotlight poster in ICML 2025
+2506.16110v1,ICML,False,Mitigating Over-Squashing in Graph Neural Networks by Spectrum-Preserving Sparsification,Published as a conference paper at ICML 2025
+2506.10235v2,ICML,False,LaMAGIC2: Advanced Circuit Formulations for Language Model-Based Analog Topology Generation,Accepted at 42nd International Conference on Machine Learning (ICML) 2025
+2506.18729v2,ICML,False,MuseControlLite: Multifunctional Music Generation with Lightweight Conditioners,Accepted by the 42nd International Conference on Machine Learning (ICML 2025)
+2507.07418v1,ICML,False,Optimal Auction Design in the Joint Advertising,"Accepted by ICML 2025 (International Conference on Machine Learning). 17 pages, 4 figures"
+2506.10031v1,ICML,False,scSSL-Bench: Benchmarking Self-Supervised Learning for Single-Cell Data,Accepted at ICML 2025 (Spotlight)
+2506.09940v1,ICML,False,The Sample Complexity of Online Strategic Decision Making with Information Asymmetry and Knowledge Transportability,Accepted at ICML 2025
+2507.00440v1,ICML,False,A Recipe for Causal Graph Regression: Confounding Effects Revisited,ICML 2025 accepted
+2601.12008v1,ICML,False,Extreme Value Policy Optimization for Safe Reinforcement Learning,Published in the 42nd International Conference on Machine Learning (ICML 2025)
+2610.04039v1,ICML,False,Adaptive Partitioning Schemes for Optimistic Optimization,Accepted at ICML 2025
+2509.18507v1,ICML,False,Dynamical Modeling of Behaviorally Relevant Spatiotemporal Patterns in Neural Imaging Data,Published at the 42nd International Conference on Machine Learning (ICML) 2025. Code available at: https://github.com/ShanechiLab/SBIND/
+2506.17292v2,ICML,False,Theoretically Unmasking Inference Attacks Against LDP-Protected Clients in Federated Vision Models,Accepted to ICML 2025
+2611.27511v1,ICML,False,Breaking the Barrier of Hard Samples: A Data-Centric Approach to Synthetic Data for Medical Tasks,"54 pages, including appendices. Published at ICML 2025. Original publication: https://proceedings.mlr.press/v267/de-souza25a.html"
+2506.19031v1,ICML,False,When Diffusion Models Memorize: Inductive Biases in Probability Flow of Minimum-Norm Shallow Neural Nets,Accepted to the Forty-second International Conference on Machine Learning (ICML 2025)
+2507.02606v1,ICML,False,De-AntiFake: Rethinking the Protective Perturbations Against Voice Cloning Attacks,Accepted by ICML 2025
+2506.12822v1,ICML,False,Enhancing Rating-Based Reinforcement Learning to Effectively Leverage Feedback from Large Vision-Language Models,Accepted to ICML 2025
+2506.07440v1,ICML,False,Federated In-Context Learning: Iterative Refinement for Improved Answer Quality,"27 pages, 16 figures. Accepted to ICML 2025"
+2507.10792v1,ICML,False,A Generalizable Physics-Enhanced State Space Model for Long-Term Dynamics Forecasting in Complex Environments,"8 pages, 6 figures, accepted in ICML 2025"
+2508.08252v1,ICML,False,ReferSplat: Referring Segmentation in 3D Gaussian Splatting,"ICML 2025 Oral, Code: https://github.com/heshuting555/ReferSplat"
+2506.22463v1,ICML,False,Modulated Diffusion: Accelerating Generative Modeling with Modulated Quantization,"26 pages, accepted by ICML 2025"
+2504.05458v1,ICLR,True,Optimizing 4D Gaussians for Dynamic Scene Video from Single Landscape Images,Accepted by ICLR 2025
+2509.08058v1,ICLR,True,How Far Are We from True Unlearnability?,This paper has been accepted by ICLR 2025
+2504.21423v1,ICLR,True,Diff-Prompt: Diffusion-Driven Prompt Generator with Mask Supervision,Accepted at ICLR 2025
+2503.04113v1,ICLR,True,Uncovering Gaps in How Humans and LLMs Interpret Subjective Language,Published at ICLR 2025
+2504.14606v1,ICLR,True,MP-Mat: A 3D-and-Instance-Aware Human Matting and Editing Framework with Multiplane Representation,Accepted by ICLR 2025
+2504.12532v1,ICLR,False,Generalization through variance: how noise shapes inductive biases in diffusion models,Accepted to ICLR 2025
+2505.16115v2,ICLR,False,A Generic Framework for Conformal Fairness,ICLR 2025 Camera Ready Version
+2503.06118v1,ICLR,False,SecureGS: Boosting the Security and Fidelity of 3D Gaussian Splatting Steganography,Accepted by ICLR 2025
+2503.12932v1,ICLR,False,Efficient Action-Constrained Reinforcement Learning via Acceptance-Rejection Method and Augmented MDPs,"23 pages, 14 figures. Accepted at ICLR 2025"
+2507.06931v1,ICLR,False,DICE: Data Influence Cascade in Decentralized Learning,Published as a poster at ICLR 2025
+2507.21455v2,ICLR,False,"Boost Self-Supervised Dataset Distillation via Parameterization, Predefined Augmentation, and Approximation",To appear in the Proceedings of the International Conference on Learning Representations (ICLR 2025)
+2504.04052v1,ICLR,False,PIORF: Physics-Informed Ollivier-Ricci Flow for Long-Range Interactions in Mesh Graph Neural Networks,Accepted to ICLR 2025. Youn-Yeol Yu and Jeongwhan Choi contributed equally to this work
+2503.08241v1,ICLR,False,HASARD: A Benchmark for Vision-Based Safe Reinforcement Learning in Embodied Agents,Accepted to ICLR 2025
+2503.10081v1,ICLR,False,AdvPaint: Protecting Images from Inpainting Manipulation via Adversarial Attention Disruption,Accepted to ICLR 2025
+2506.14439v1,ICLR,False,A General Framework for Off-Policy Learning with Partially-Observed Reward,"10 pages, 5 figures. Published as a conference paper at ICLR 2025"
+2504.05153v1,ICLR,False,SparsyFed: Sparse Adaptive Federated Training,Published as a conference paper at ICLR 2025
+2504.05806v2,ICLR,False,Meta-Continual Learning of Neural Fields,Accepted at ICLR 2025
+2506.06582v1,ICLR,False,Demystifying Topological Message-Passing with Relational Structures: A Case Study on Oversquashing in Simplicial Message-Passing,"50 pages, 12 figures, published at ICLR 2025. The Thirteenth International Conference on Learning Representations. 2025"
+2504.02620v1,ICLR,False,Efficient Model Editing with Task-Localized Sparse Fine-tuning,Accepted ICLR 2025 - https://github.com/iurada/talos-task-arithmetic
+2504.21023v1,ICLR,False,Param$Δ$ for Direct Weight Mixing: Post-Train Large Language Model at Zero Cost,Published as a conference paper at ICLR 2025
+2504.06580v2,ICLR,False,Exploring Ordinal Bias in Action Recognition for Instructional Videos,Accepted at SCSL @ ICLR 2025
+2503.13162v2,ICLR,False,Efficient Imitation under Misspecification,"38 pages, 6 figures. Published as a conference paper at ICLR 2025"
+2503.04975v1,ICLR,False,Energy-Weighted Flow Matching for Offline Reinforcement Learning,"28 pages, 11 figures, accepted by ICLR 2025"
+2503.19218v1,ICLR,False,Analytic DAG Constraints for Differentiable DAG Learning,Accepted to ICLR 2025
+2503.05239v1,ICLR,False,Robust Conformal Prediction with a Single Binary Certificate,Published as a conference paper at ICLR 2025
+2506.01629v1,ACL,True,Cross-Lingual Generalization and Compression: From Language-Specific to Shared Neurons,"Paper accepted for publication at ACL 2025 Main; 10 pages, 20 figures, 4 tables"
+2506.18102v1,ACL,True,InspireDebate: Multi-Dimensional Subjective-Objective Evaluation-Guided Reasoning and Optimization for Debating,20 pages; Accepted to ACL 2025 Main
+2506.10737v1,ACL,True,TaxoAdapt: Aligning LLM-Based Multidimensional Taxonomy Construction to Evolving Research Corpora,Accepted to ACL 2025 Main Conference. Code available at: https://github.com/pkargupta/taxoadapt
+2507.00999v1,ACL,True,La Leaderboard: A Large Language Model Leaderboard for Spanish Varieties and Languages of Spain and Latin America,Accepted at ACL 2025 Main
+2507.00828v1,ACL,True,ProxAnn: Use-Oriented Evaluations of Topic Models and Document Clustering,Accepted to ACL 2025 (Main)
+2506.01319v1,ACL,False,Learning Sparsity for Effective and Efficient Music Performance Question Answering,Accepted to the main conference of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025)
+2509.14270v2,ACL,False,SpeechWeave: Diverse Multilingual Synthetic Text & Audio Data Generation Pipeline for Training Text to Speech Models,Accepted at ACL 2025
+2506.15755v1,ACL,False,VLMInferSlow: Evaluating the Efficiency Robustness of Large Vision-Language Models as a Service,Accepted by ACL 2025
+2506.04020v1,ACL,False,QQSUM: A Novel Task and Model of Quantitative Query-Focused Summarization for Review-based Product Question Answering,Paper accepted to ACL 2025 Main Conference
+2507.19362v1,ACL,False,LOTUS: A Leaderboard for Detailed Image Captioning from Quality to Societal Bias and User Preferences,Accepted to ACL 2025. Leaderboard: huggingface.co/spaces/nvidia/lotus-vlm-bias-leaderboard
+2507.17015v1,ACL,False,Can External Validation Tools Improve Annotation Quality for LLM-as-a-Judge?,Accepted at ACL 2025
+2507.09506v2,ACL,False,Ref-Long: Benchmarking the Long-context Referencing Capability of Long-context Language Models,ACL 2025 Main Conference. First 2 authors contributed equally. Project webpage: https://wujunjie1998.github.io/Ref-Long-website/
+2507.06838v2,ACL,False,Shifting from Ranking to Set Selection for Retrieval Augmented Generation,Accepted to ACL 2025 main (Oral Presentation)
+2509.11698v1,ACL,False,CoachMe: Decoding Sport Elements with a Reference-Based Coaching Instruction Generation Model,"Published in Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), ACL 2025. Official version: https://doi.org/10.18653/v1/2025.acl-long.1413"
+2507.17849v1,ACL,False,Dynamic and Generalizable Process Reward Modeling,Accepted by ACL 2025 Main
+2506.02378v1,ACL,False,Exploring Explanations Improves the Robustness of In-Context Learning,Accepted to ACL 2025 (Main Conference)
+2506.06238v1,ACL,False,Explaining Matters: Leveraging Definitions and Semantic Expansion for Sexism Detection,Proceedings of the 2025 Annual Meeting of the Association for Computational Linguistics (ACL). ACL 2025 - Main Conference
+2506.02998v2,ACL,False,A Multi-Agent Framework for Mitigating Dialect Biases in Privacy Policy Question-Answering Systems,Accepted to ACL 2025 Main Conference
+2506.12551v2,ACL,False,MEraser: An Effective Fingerprint Erasure Approach for Large Language Models,"Accepted by ACL 2025, Main Conference, Long Paper"
+2506.03149v1,ACL,False,Causal Estimation of Tokenisation Bias,Published as a conference paper at ACL 2025
+2506.19571v1,ACL,False,Has Machine Translation Evaluation Achieved Human Parity? The Human Reference and the Limits of Progress,Accepted at ACL 2025 Main Conference. 24 pages
+2506.21538v1,ACL,False,Maximal Matching Matters: Preventing Representation Collapse for Robust Cross-Modal Retrieval,Accepted at the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025 Main)
+2506.05598v1,ACL,False,SynthesizeMe! Inducing Persona-Guided Prompts for Personalized Reward Models in LLMs,ACL 2025 Main Conference
+2506.02172v1,ACL,False,Different Speech Translation Models Encode and Translate Speaker Gender Differently,Accepted at ACL 2025
+2506.04592v1,ACL,False,Safe: Enhancing Mathematical Reasoning in Large Language Models via Retrospective Step-aware Formal Verification,Accepted in ACL 2025
+2509.20751v1,EMNLP,True,"Seeing Through Words, Speaking Through Pixels: Deep Representational Alignment Between Vision and Language Models",Accepted at EMNLP 2025 (camera-ready)
+2509.16765v2,EMNLP,True,The Sound of Syntax: Finetuning and Comprehensive Evaluation of Language Models for Speech Pathology,EMNLP 2025 Oral Presentation
+2509.17030v1,EMNLP,True,The Transfer Neurons Hypothesis: An Underlying Mechanism for Language Latent Space Transitions in Multilingual LLMs,"57 pages, 47 figures and 41 tables; Accepted to EMNLP 2025 Main"
+2510.00567v1,EMNLP,True,Are Large Language Models Chronically Online Surfers? A Dataset for Chinese Internet Meme Explanation,"Accepted to EMNLP 2025 Main Conference. 22 pages, 3 figures, 13 tables. GitHub: github.com/yuboxie/chime"
+2511.00268v1,EMNLP,True,IL-PCSR: Legal Corpus for Prior Case and Statute Retrieval,Accepted at EMNLP 2025 (Main)
+2510.02463v2,EMNLP,False,"CLARITY: Clinical Assistant for Routing, Inference, and Triage",Accepted to EMNLP 2025 (Industrial Track)
+2509.17740v1,EMNLP,False,WISE: Weak-Supervision-Guided Step-by-Step Explanations for Multimodal LLMs in Image Classification,Accepted at EMNLP 2025 (Main)
+2510.21143v2,EMNLP,False,PanicToCalm: A Proactive Counseling Agent for Panic Attacks,Accepted in EMNLP 2025
+2509.21108v1,EMNLP,False,VoiceBBQ: Investigating Effect of Content and Acoustics in Social Bias of Spoken Language Model,Accepted EMNLP 2025 main
+2509.18293v2,EMNLP,False,Evaluating Large Language Models for Detecting Antisemitism,Accepted to EMNLP 2025 Main Conference
+2509.17249v1,EMNLP,False,Extending Automatic Machine Translation Evaluation to Book-Length Documents,Accepted for EMNLP 2025 main conference
+2510.01659v1,EMNLP,False,MDSEval: A Meta-Evaluation Benchmark for Multimodal Dialogue Summarization,Accepted by EMNLP 2025
+2510.11928v1,EMNLP,False,Discrepancy Detection at the Data Level: Toward Consistent Multilingual Question Answering,Long paper accepted at EMNLP 2025
+2510.08152v1,EMNLP,False,DACIP-RC: Domain Adaptive Continual Instruction Pre-Training via Reading Comprehension on Business Conversations,Accepted to the EMNLP 2025 Industry Track. Equal contribution from the first four authors
+2512.02593v1,EMNLP,False,Spoken Conversational Agents with Large Language Models,Accepted to EMNLP 2025 Tutorial
+2510.06677v2,EMNLP,False,Incremental Summarization for Customer Support via Progressive Note-Taking and Agent Feedback,Accepted at EMNLP 2025 Industry Track
+2509.16680v1,EMNLP,False,ProtoVQA: An Adaptable Prototypical Framework for Explainable Fine-Grained Visual Question Answering,Accepted to EMNLP 2025 Main Conference
+2510.12825v1,EMNLP,False,Classifier-Augmented Generation for Structured Workflow Prediction,Accepted at EMNLP 2025
+2509.26224v1,EMNLP,False,Type-Less yet Type-Aware Inductive Link Prediction with Pretrained Language Models,Accepted and to appear in Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP 2025)
+2510.13494v1,EMNLP,False,LiteraryQA: Towards Effective Evaluation of Long-document Narrative QA,Accepted to EMNLP 2025 Main Conference. 22 pages
+2509.17395v1,EMNLP,False,FinDebate: Multi-Agent Collaborative Intelligence for Financial Analysis,Accepted at FinNLP@EMNLP 2025. Camera-ready version
+2509.23879v1,EMNLP,False,PCRI: Measuring Context Robustness in Multimodal Models for Enterprise Applications,Accepted in EMNLP 2025
+2511.01101v2,EMNLP,False,TSVer: A Benchmark for Fact Verification Against Time-Series Evidence,Published at EMNLP 2025. v2 includes a revised version of the dataset
+2510.24425v2,EMNLP,False,Comprehensive and Efficient Distillation for Lightweight Sentiment Analysis Models,"Accepted by EMNLP 2025. 22 pages, 9 figures. The first two authors contribute equally"
+2510.17548v2,EMNLP,False,"When Annotators Disagree, Topology Explains: Mapper, a Topological Tool for Exploring Text Embedding Geometry and Ambiguity","Accepted to appear in the Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP 2025, Main Conference)"
+2505.22079v1,CVPR,True,Bringing CLIP to the Clinic: Dynamic Soft Labels and Negation-Aware Learning for Medical Analysis,"16 pages (8 main, 2 references, 6 appendix), 13 figures. Accepted to CVPR 2025. This author-accepted manuscript includes an expanded ethics/data user agreement section. The final version will appear in the Proceedings of CVPR 2025"
+2507.07831v1,CVPR,True,Rethinking Query-based Transformer for Continual Image Segmentation,This work is accepted by CVPR 2025
+2506.23623v1,CVPR,True,Revisiting Audio-Visual Segmentation with Vision-Centric Transformer,Accepted by CVPR 2025; Code: https://github.com/spyflying/VCT_AVS; Models: https://huggingface.co/nowherespyfly/VCT_AVS
+2603.01759v1,CVPR,True,Meta-Learning Hyperparameters for Parameter Efficient Fine-Tuning,Accepted by CVPR 2025 (Highlight). Code is available at: https://github.com/doem97/metalora
+2507.02299v1,CVPR,True,DreamComposer++: Empowering Diffusion Models with Multi-View Conditions for 3D Content Generation,"Accepted by TPAMI, extension of CVPR 2024 paper DreamComposer"
+2505.10841v1,CVPR,False,RefPose: Leveraging Reference Geometric Correspondences for Accurate 6D Pose Estimation of Unseen Objects,Accepted at CVPR 2025
+2506.11417v1,CVPR,False,"Stop learning it all to mitigate visual hallucination, Focus on the hallucination target",Accepted to CVPR 2025
+2505.12745v1,CVPR,False,PEER pressure: Model-to-Model Regularization for Single Source Domain Generalization,"21 pages, 9 figures, Accepted at CVPR 2025"
+2504.17788v1,CVPR,False,Dynamic Camera Poses and Where to Find Them,Accepted to CVPR 2025. Project Page: https://research.nvidia.com/labs/dir/dynpose-100k
+2505.16376v1,CVPR,False,DeCafNet: Delegate and Conquer for Efficient Temporal Grounding in Long Videos,Accepted by CVPR 2025
+2504.11230v3,CVPR,False,CAP-Net: A Unified Network for 6D Pose and Size Estimation of Categorical Articulated Parts from a Single RGB-D Image,To appear in CVPR 2025 (Highlight)
+2505.23353v1,CVPR,False,Synthetic Generation and Latent Projection Denoising of Rim Lesions in Multiple Sclerosis,"Accepted full paper in Synthetic Data @ CVPR 2025 12 pages, 10 figures"
+2504.10676v1,CVPR,False,H-MoRe: Learning Human-centric Motion Representation for Action Analysis,"15 pages, 14 figures, 7 tables, accepted to CVPR 2025 (Highlight)"
+2505.24476v1,CVPR,False,Period-LLM: Extending the Periodic Capability of Multimodal Large Language Model,Accepted by CVPR 2025
+2504.12717v1,CVPR,False,Post-pre-training for Modality Alignment in Vision-Language Foundation Models,Accepted to CVPR 2025; Code: https://github.com/yshinya6/clip-refine
+2507.02687v1,CVPR,False,APT: Adaptive Personalized Training for Diffusion Models with Limited Data,CVPR 2025 camera ready. Project page: https://lgcnsai.github.io/apt
+2601.07377v1,CVPR,False,Learning Dynamic Collaborative Network for Semi-supervised 3D Vessel Segmentation,Accepted to the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2025
+2504.11879v1,CVPR,False,Learning Compatible Multi-Prize Subnetworks for Asymmetric Retrieval,Accepted to CVPR 2025
+2605.07149v1,CVPR,False,Real-IAD MVN: A Multi-View Normal Vector Dataset and Benchmark for High-Fidelity Industrial Anomaly Detection,Accepted to CVPR 2025. 15 pages
+2504.11773v1,CVPR,False,TacoDepth: Towards Efficient Radar-Camera Depth Estimation with One-stage Fusion,Accepted by CVPR 2025 (Oral Presentation)
+2506.12585v1,CVPR,False,DejaVid: Encoder-Agnostic Learned Temporal Matching for Video Classification,"Accepted to CVPR 2025 (IEEE/CVF Conference on Computer Vision and Pattern Recognition), main conference, poster presentation"
+2505.04270v1,CVPR,False,Object-Shot Enhanced Grounding Network for Egocentric Video,Accepted by CVPR 2025
+2504.13129v2,CVPR,False,Science-T2I: Addressing Scientific Illusions in Image Synthesis,"Accepted to CVPR 2025. Code, docs, weight, benchmark and training data are all avaliable at https://jialuo-li.github.io/Science-T2I-Web"
+2505.20861v1,CVPR,False,Exploring Timeline Control for Facial Motion Generation,"Accepted by CVPR 2025, Project Page: https://humanaigc.github.io/facial-motion-timeline-control/"
+2506.09369v1,CVPR,False,ScaleLSD: Scalable Deep Line Segment Detection Streamlined,"accepted to CVPR 2025; 17 pages, appendices included"
